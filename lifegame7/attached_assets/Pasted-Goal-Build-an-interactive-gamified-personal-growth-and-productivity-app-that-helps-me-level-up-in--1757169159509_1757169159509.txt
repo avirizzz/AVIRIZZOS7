@@ -1,0 +1,119 @@
+Goal:
+Build an interactive, gamified personal growth and productivity app that helps me level up in life by tracking habits, hobbies, academics, goals, and lifestyle activities in a highly visual, techy, and modern game-like UI.
+
+Core MVP Features (Must-Haves):
+
+Gamified Habits & Hobbies System
+
+Ability to add, delete, and edit hobbies/habits.
+
+Each hobby/habit has its own individual level progression (slow and gradual).
+
+Practicing daily increases XP; missing a day decreases XP.
+
+Each activity should have fun animations or level-up notifications when progress is made.
+
+Timetable & Scheduling
+
+Ability to create, edit, and delete a timetable.
+
+Can schedule daily/weekly tasks inside the timetable.
+
+Progress bars or “completion streaks” for scheduled items.
+
+Academic Progress Tracker
+
+Section to input marks for different subjects.
+
+Each subject has its own individual level (progression based on marks entered).
+
+Subject levels contribute to overall academic level.
+
+Goals & Achievements
+
+Ability to create weekly and monthly goals.
+
+Progress bar or XP bar for each goal.
+
+Completing goals should give bonus XP across relevant categories.
+
+Book Progression Tracker
+
+Add books being read.
+
+Track % progress for each book.
+
+Completing a book grants a “Book Mastery” badge and XP.
+
+Social Media Usage Tracker
+
+User can log time spent on social media daily.
+
+If time is below a set limit → gain XP.
+
+If time is above limit → lose XP.
+
+Display this in a gamified “Discipline Level” meter.
+
+Overall Player Level System
+
+Global level starts at “Noob Idiot” → scales up to “GOATED”.
+
+Overall level is calculated dynamically from:
+
+Hobby levels
+
+Habit levels
+
+Subject levels
+
+Social Media discipline
+
+Goals
+
+Missing tasks reduces XP in respective areas, impacting overall level.
+
+Gamification & UI Requirements
+
+UI must feel like a modern RPG game dashboard.
+
+Use XP bars, progress rings, badges, character avatars, and animated level-ups.
+
+Each section (hobbies, habits, subjects, goals, books, social media) should feel like a quest board.
+
+Levels should progress gradually (not too fast) so that growth feels earned.
+
+For failures (like missing a habit), use fun but motivating penalties (e.g., losing XP with a sad sound effect).
+
+Modern, techy look with neon highlights, smooth animations, and interactive buttons.
+
+MVP Priorities (Build Order)
+
+Habit & Hobby system with levels
+
+Overall player level calculation
+
+Timetable + task scheduling
+
+Subject/marks tracking
+
+Weekly & monthly goals
+
+Book progression
+
+Social media tracker
+
+Stretch Features (Future Enhancements, not MVP)
+
+Avatar customizations (character levels up with you).
+
+Leaderboards (compare with friends).
+
+Achievement trophies for streaks, goal completions, and book finishes.
+
+Daily/weekly quests auto-generated.
+
+Motivational AI coach/assistant.
+
+⚡ Key Reminder to Builder:
+This must not feel like a boring productivity tracker. It should feel like playing an RPG game of my life, where leveling up in habits, studies, and lifestyle is the actual win.
